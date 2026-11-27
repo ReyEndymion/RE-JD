@@ -1,0 +1,5 @@
+node_modules/
+.env
+downloads/
+*.log
+*.muse-github-snapshot-sync.json
